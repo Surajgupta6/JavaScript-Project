@@ -1,0 +1,39 @@
+body{
+    background-color: aqua;
+}
+.main{
+    display: flex;
+    height: 85vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.counter {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+.buttons {
+    display: flex;
+    gap: 20px;
+}
+button {
+    width: 150px;
+    height: 35px;
+    border: 1px solid black;
+    border-radius: 20px;
+    cursor: pointer;
+    color: white;
+    font-size: 18px;
+}
+#decrease {
+    background-color: #e74c3c;
+}
+
+#reset {
+    background-color: #3498db;
+}
+
+/* Increase */
+#increase {
+    background-color: #2ecc71;
+}
