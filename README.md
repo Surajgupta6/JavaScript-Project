@@ -4,15 +4,14 @@ A collection of beginner-friendly **JavaScript projects** built while learning a
 
 ## Projects
 
-### 1. Counter App
+### 1. Background Color Switcher
 
-A simple counter application with:
+A simple project that changes the webpage's background color when the user clicks a color button.
 
-- Increase button
-- Decrease button
-- Reset button
-- Prevents the counter from going below `0`
-- Alert when trying to decrease below `0`
+**Features:**
+- Multiple color options
+- Click-based background color change
+- DOM event handling
 
 **Technologies:** HTML, CSS, JavaScript
 
@@ -31,14 +30,15 @@ A real-time clock that displays the user's local time.
 
 ---
 
-### 3. Background Color Switcher
+### 3. Counter App
 
-A simple project that changes the webpage's background color when the user clicks a color button.
+A simple counter application with:
 
-**Features:**
-- Multiple color options
-- Click-based background color change
-- DOM event handling
+- Increase button
+- Decrease button
+- Reset button
+- Prevents the counter from going below `0`
+- Alert when trying to decrease below `0`
 
 **Technologies:** HTML, CSS, JavaScript
 
