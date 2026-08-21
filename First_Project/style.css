@@ -1,0 +1,44 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+    font-family:Arial, sans-serif;
+    background-color: white;
+}
+.canvas{
+    text-align: center;
+    padding-top: 40px;
+}
+h1{
+    font-size : 36px;
+    margin-bottom:30px;
+}
+button{
+    width:60px;
+    height:60px;
+    margin:0 1px;
+    border: 1px solid black;
+    cursor:pointer;
+}
+
+#skyblue {
+    background-color: skyblue;
+}
+#indianred {
+    background-color: indianred;
+}
+#grey {
+    background-color: grey;
+}
+#palegreen {
+    background-color: palegreen;
+}
+h2{
+    text-align: center;
+    margin:45px auto 0;
+    font-size:25px;
+    max-width:750px;
+}
