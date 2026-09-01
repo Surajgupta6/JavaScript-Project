@@ -1,0 +1,29 @@
+body{
+    background-color:rebeccapurple;
+}
+button{
+    border-radius: 50%;
+    border: 1px solid black;
+    height: 100px;
+    width: 100px;
+    padding:0px;
+}
+button:hover{
+    border:5px dashed red;
+    cursor: pointer;
+}
+.option{
+    border-radius: 50%;
+    border: 50%;
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+}
+table tr th{
+    color:rgb(16, 16, 117);
+    background-color:rgb(117, 204, 233);
+}
+table tr td{
+    color:rgb(25, 59, 255);
+    background-color: rgb(255, 127, 227);
+}
